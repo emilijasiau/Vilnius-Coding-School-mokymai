@@ -25,6 +25,54 @@
 
     <button type="submit">Siųsti</button>
 </form>
+<form>
+  <label for="preke">Pasirink prekę:</label>
+  <input type="text" id="preke" name="preke" list="prekiu_sarasas">
+
+  <datalist id="prekiu_sarasas">
+    <option value="duona">
+    <option value="batonas">
+    <option value="pienas">
+    <option value="dešrelės">
+    <option value="obuoliai">
+  </datalist>
+
+  <br><br>
+  <button type="submit">Siųsti</button>
+</form>
+<h3.1>Tinklalapių kūrimas</h3.1>
+
+<ul>
+  <li>Frontend, naudojamos technologijos:
+    <ol>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript, galima naudoti šiuos karkasus:
+        <ul>
+          <li><label><input type="checkbox" name="frontend" value="jquery"> jQuery</label></li>
+          <li><label><input type="checkbox" name="frontend" value="angular"> AngularJS</label></li>
+          <li><label><input type="checkbox" name="frontend" value="react"> ReactJS</label></li>
+          </ul>
+</ol>
+</li>
+
+<li>Backend, naudojamos technologijos:
+    <ul>
+          <li><label><input type="checkbox" name="frontend" value="php"> php</label></li>
+          <li><label><input type="checkbox" name="frontend" value="Java"> Java</label></li>
+          <li><label><input type="checkbox" name="frontend" value="NOODLE js"> NOODLE js</label></li>
+          </ul>
+          </li>
+<li>Duomenų bazės, galima rinktis norima:
+    <ul>
+          <li><label><input type="checkbox" name="frontend" value="My sql"> My sql</label></li>
+          <li><label><input type="checkbox" name="frontend" value="Manda db"> Manda db</label></li>
+          <li><label><input type="checkbox" name="frontend" value="sql"> sql</label></li>
+          </ul>
+          </li>
+
+
+
 <h3>Kokie filmai tau patinka?:</h3>
 
 <form>
@@ -37,6 +85,7 @@
     <button type="submit">Siųsti</button>
 </form>
 <h4>antraštė</h4>
+
 <a href="https://www.google.com" target="_blank">
 <img src="images/pexels-photo-3628100.webp"/>
 </a>
@@ -45,6 +94,57 @@
 <a href="images/pexels-photo-3628100.webp" target="_blank"> 
     <img src="images/pexels-photo-3628100.webp" style="width:300px; height:200px;">
 </a>
+
+<h5>FORMOS SU VARDU/PAVARDE</h5>
+<form action="#" method="post">
+    <table>
+        <tr>
+            <td>Vartotojo vardas</td>
+            <td>
+                <input type="text" name="vardas" placeholder="Įveskite vardą" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Slaptažodis</td>
+            <td>
+                <input type="password" name="slaptazodis" placeholder="Įveskite slaptažodį" required>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <input type="submit" value="Prisijungti">
+            </td>
+        </tr>
+    </table>
+</form>
+<form action="#" method="post">
+    <table>
+        <tr>
+            <td>Jūsų vardas</td>
+            <td>
+                <input type="text" name="vardas" placeholder="Įveskite vardą" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Jūsų el. pašto adresas</td>
+            <td>
+                <input type="text" name="El. paštas" placeholder="El. paštas" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Jūsų tekstas</td>
+            <td>
+                 <textarea name="zinute" placeholder="Įrašykite savo žinutę..."></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <input type="submit" value="Siūsti žinutę">
+            </td>
+        </tr>
+    </table>
+</form>
+
 </div>
 </body>
 
